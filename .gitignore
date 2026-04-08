@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Temp audio files
+temp.wav
+temp_voice.wav
+
+# Secrets - never commit!
+.streamlit/secrets.toml
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
